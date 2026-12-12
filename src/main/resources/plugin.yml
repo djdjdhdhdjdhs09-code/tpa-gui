@@ -1,0 +1,22 @@
+name: TpaGui
+version: 1.0.0
+main: com.example.tpagui.Main
+api-version: '1.21.11'
+description: Teleport requests with a simple GUI menu.
+commands:
+  tpa:
+    description: Open the player menu or send a teleport request.
+    usage: /tpa [player]
+    permission: tpagui.use
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept
+    permission: tpagui.use
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /tpdeny
+    permission: tpagui.use
+permissions:
+  tpagui.use:
+    description: Allows using the TPA commands and menu.
+    default: true
