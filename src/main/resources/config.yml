@@ -1,0 +1,8 @@
+# How long a request stays valid (seconds)
+timeout-seconds: 60
+
+# How long a player must wait before sending another request (seconds)
+cooldown-seconds: 10
+
+# Title of the menu (use English letters only)
+gui-title: "Teleport Request"
